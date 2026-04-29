@@ -1,0 +1,263 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Contact — Shodipe Pelumi Oluwaseun</title>
+  <link rel="stylesheet" href="style.css"/>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"/>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;0,700;1,400;1,600&family=DM+Sans:wght@300;400;500&family=Courier+Prime:wght@400;700&display=swap" rel="stylesheet"/>
+</head>
+<body>
+ 
+<!-- ── NAV ── -->
+<nav class="nav" id="nav">
+  <div class="nav-logo">AAO</div>
+  <div class="nav-links">
+    <a href="index.html" class="nav-link"><i class="fa-solid fa-house-chimney"></i> Home</a>
+    <a href="about.html" class="nav-link"><i class="fa-solid fa-user"></i> About</a>
+    <a href="contact.html" class="nav-link active"><i class="fa-solid fa-envelope"></i> Contact</a>
+  </div>
+  <button class="menu-btn" id="menuBtn" aria-label="Menu">
+    <i class="fa-solid fa-bars" id="menuIcon"></i>
+  </button>
+</nav>
+ 
+<div class="overlay" id="overlay">
+  <button class="overlay-close" id="overlayClose"><i class="fa-solid fa-xmark"></i></button>
+  <div class="overlay-links">
+    <a href="index.html" class="ol-link"><span>01</span> Home</a>
+    <a href="about.html" class="ol-link"><span>02</span> About</a>
+    <a href="contact.html" class="ol-link"><span>03</span> Contact</a>
+  </div>
+  <div class="overlay-footer">HIM Student &middot; FBMS &middot; 200L</div>
+</div>
+ 
+<!-- ── PAGE HEADER ── -->
+<section class="page-header">
+  <div class="container">
+    <div class="ph-tag fade-in" style="--i:0"><i class="fa-solid fa-paper-plane"></i> Contact</div>
+    <h1 class="ph-title fade-in" style="--i:1">Let's<br/><em>Connect</em></h1>
+    <p class="ph-sub fade-in" style="--i:2">Academic enquiries, collaborations, and conversations welcome.</p>
+  </div>
+  <div class="ph-line"></div>
+</section>
+ 
+<!-- ── CONTACT MAIN ── -->
+<section class="contact-sec section">
+  <div class="container">
+    <div class="contact-grid">
+ 
+      <!-- Info -->
+      <div class="contact-info">
+        <div class="scroll-reveal">
+          <h2 class="section-title">Get In<br/><em>Touch</em></h2>
+          <p class="ci-sub">Whether it's about academic collaboration, health informatics discussions, or general enquiries — fill the form or reference the details below.</p>
+        </div>
+ 
+        <div class="ci-items">
+          <div class="ci-item scroll-reveal" style="--si:0">
+            <div class="ci-icon"><i class="fa-solid fa-building-columns"></i></div>
+            <div class="ci-text">
+              <strong>Faculty</strong>
+              <span>Faculty of Biomedical Sciences (FBMS)</span>
+            </div>
+          </div>
+          <div class="ci-item scroll-reveal" style="--si:1">
+            <div class="ci-icon"><i class="fa-solid fa-briefcase-medical"></i></div>
+            <div class="ci-text">
+              <strong>Program</strong>
+              <span>Health Information Management — 200 Level</span>
+            </div>
+          </div>
+          <div class="ci-item scroll-reveal" style="--si:2">
+            <div class="ci-icon"><i class="fa-solid fa-id-badge"></i></div>
+            <div class="ci-text">
+              <strong>Matric Number</strong>
+              <span>25/0117</span>
+            </div>
+          </div>
+          <div class="ci-item scroll-reveal" style="--si:3">
+            <div class="ci-icon"><i class="fa-solid fa-location-dot"></i></div>
+            <div class="ci-text">
+              <strong>Location</strong>
+              <span>Nigeria · Available for Campus &amp; Online Contact</span>
+            </div>
+          </div>
+        </div>
+ 
+        <!-- Available tag -->
+        <div class="avail-tag scroll-reveal">
+          <div class="av-dot"></div>
+          <div>
+            <strong>Currently Available</strong>
+            <span>For academic &amp; study-related conversations</span>
+          </div>
+        </div>
+      </div>
+ 
+      <!-- Form -->
+      <div class="form-wrap scroll-reveal" style="--si:0.1">
+        <form id="contactForm" class="contact-form" novalidate>
+          <div class="form-header">
+            <i class="fa-solid fa-envelope-open-text"></i>
+            <div>
+              <h3>Send a Message</h3>
+              <p>I'll get back to you promptly.</p>
+            </div>
+          </div>
+ 
+          <div class="form-row-2">
+            <div class="fg" id="fg-fn">
+              <label><i class="fa-solid fa-user"></i> First Name</label>
+              <input type="text" id="fn" placeholder="Your first name"/>
+              <span class="ferr"><i class="fa-solid fa-triangle-exclamation"></i> Required</span>
+            </div>
+            <div class="fg" id="fg-ln">
+              <label><i class="fa-solid fa-user"></i> Last Name</label>
+              <input type="text" id="ln" placeholder="Your last name"/>
+              <span class="ferr"><i class="fa-solid fa-triangle-exclamation"></i> Required</span>
+            </div>
+          </div>
+ 
+          <div class="fg" id="fg-em">
+            <label><i class="fa-solid fa-at"></i> Email</label>
+            <input type="email" id="em" placeholder="you@example.com"/>
+            <span class="ferr"><i class="fa-solid fa-triangle-exclamation"></i> Valid email required</span>
+          </div>
+ 
+          <div class="fg" id="fg-sub">
+            <label><i class="fa-solid fa-tag"></i> Topic</label>
+            <div class="sel-wrap">
+              <select id="sub">
+                <option value="" disabled selected>Select a topic…</option>
+                <option>Academic Collaboration</option>
+                <option>Health Informatics Discussion</option>
+                <option>HIM / FBMS Enquiry</option>
+                <option>General Message</option>
+              </select>
+              <i class="fa-solid fa-chevron-down sel-arr"></i>
+            </div>
+            <span class="ferr"><i class="fa-solid fa-triangle-exclamation"></i> Please select a topic</span>
+          </div>
+ 
+          <div class="fg" id="fg-msg">
+            <label><i class="fa-solid fa-message"></i> Message</label>
+            <textarea id="msg" rows="5" placeholder="Your message…"></textarea>
+            <div class="char-row"><span id="cc">0</span> / 500</div>
+            <span class="ferr"><i class="fa-solid fa-triangle-exclamation"></i> At least 10 characters required</span>
+          </div>
+ 
+          <button type="submit" class="btn-main full" id="subBtn">
+            <i class="fa-solid fa-paper-plane" id="subIcon"></i>
+            <span id="subTxt">Send Message</span>
+          </button>
+ 
+          <div class="form-ok" id="formOk">
+            <i class="fa-solid fa-circle-check"></i>
+            <div>
+              <strong>Message sent!</strong>
+              <span>Thank you — I'll reply as soon as possible.</span>
+            </div>
+          </div>
+        </form>
+      </div>
+ 
+    </div>
+  </div>
+</section>
+ 
+<!-- ── FAQ ── -->
+<section class="faq-sec section alt-bg">
+  <div class="container">
+    <div class="sec-head-center scroll-reveal">
+      <div class="side-label-center"><i class="fa-solid fa-circle-question"></i> FAQs</div>
+      <h2 class="section-title center">Common<br/><em>Questions</em></h2>
+    </div>
+    <div class="faq-list">
+ 
+      <div class="faq-item scroll-reveal" style="--si:0">
+        <div class="faq-q">
+          <span><i class="fa-solid fa-stethoscope"></i> What is Health Information Management?</span>
+          <i class="fa-solid fa-plus faq-toggle"></i>
+        </div>
+        <div class="faq-a">
+          HIM is the discipline concerned with the acquisition, analysis, and protection of health data in clinical and administrative environments. It covers medical records, ICD/CPT coding, health information systems, legal compliance, and data governance — enabling better healthcare decisions.
+        </div>
+      </div>
+ 
+      <div class="faq-item scroll-reveal" style="--si:1">
+        <div class="faq-q">
+          <span><i class="fa-solid fa-flask"></i> What is FBMS?</span>
+          <i class="fa-solid fa-plus faq-toggle"></i>
+        </div>
+        <div class="faq-a">
+          FBMS stands for the Faculty of Biomedical Sciences. It is the academic faculty that houses Health Information Management alongside other allied and biomedical sciences programs. Students in FBMS benefit from an interdisciplinary environment that deepens clinical understanding.
+        </div>
+      </div>
+ 
+      <div class="faq-item scroll-reveal" style="--si:2">
+        <div class="faq-q">
+          <span><i class="fa-solid fa-handshake"></i> How can we collaborate?</span>
+          <i class="fa-solid fa-plus faq-toggle"></i>
+        </div>
+        <div class="faq-a">
+          I welcome academic partnerships, peer study arrangements, health informatics conversations, and general enquiries about the HIM program. Simply send a message via the form above and I'll respond as soon as possible.
+        </div>
+      </div>
+ 
+      <div class="faq-item scroll-reveal" style="--si:3">
+        <div class="faq-q">
+          <span><i class="fa-solid fa-graduation-cap"></i> What are your academic goals?</span>
+          <i class="fa-solid fa-plus faq-toggle"></i>
+        </div>
+        <div class="faq-a">
+          My goal is to graduate with strong distinctions in Health Information Management, develop expertise in Electronic Medical Records and health data governance, and contribute to improving the health information infrastructure in Nigeria's clinical institutions.
+        </div>
+      </div>
+ 
+    </div>
+  </div>
+</section>
+ 
+<!-- TICKER -->
+<div class="ticker">
+  <div class="ticker-inner">
+    <span><i class="fa-solid fa-briefcase-medical"></i> Health Information Management</span>
+    <span class="t-dot">✦</span>
+    <span><i class="fa-solid fa-flask"></i> Faculty of Biomedical Sciences</span>
+    <span class="t-dot">✦</span>
+    <span><i class="fa-solid fa-id-badge"></i> Matric No: 25/0116</span>
+    <span class="t-dot">✦</span>
+    <span><i class="fa-solid fa-layer-group"></i> 200 Level Student</span>
+    <span class="t-dot">✦</span>
+    <span><i class="fa-solid fa-user-graduate"></i> Shodipe Pelumi Oluwaseun</span>
+    <span class="t-dot">✦</span>
+    <span><i class="fa-solid fa-briefcase-medical"></i> Health Information Management</span>
+    <span class="t-dot">✦</span>
+    <span><i class="fa-solid fa-flask"></i> Faculty of Biomedical Sciences</span>
+    <span class="t-dot">✦</span>
+    <span><i class="fa-solid fa-id-badge"></i> Matric No: 25/0116</span>
+    <span class="t-dot">✦</span>
+    <span><i class="fa-solid fa-layer-group"></i> 200 Level Student</span>
+    <span class="t-dot">✦</span>
+    <span><i class="fa-solid fa-user-graduate"></i>Ajao Afeez Olamide</span>
+  </div>
+</div>
+ 
+<!-- FOOTER -->
+<footer class="footer">
+  <div class="container footer-inner">
+    <div class="foot-brand">AAO</div>
+    <p class="foot-copy">Ajao Afeez OLamide &middot; HIM Student &middot; FBMS &middot; 200L &middot; 25/0117</p>
+    <nav class="foot-nav">
+      <a href="index.html"><i class="fa-solid fa-house-chimney"></i></a>
+      <a href="about.html"><i class="fa-solid fa-user"></i></a>
+      <a href="contact.html"><i class="fa-solid fa-envelope"></i></a>
+    </nav>
+  </div>
+</footer>
+ 
+<script src="script.js"></script>
+</body>
+</html>
